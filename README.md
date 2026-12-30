@@ -2,7 +2,13 @@
 
 This repository contains **200 generated instances** of the two-dimensional variable-sized bin packing problem (2DVSBPP). There are 174,000 rectangular items across the dataset. Each instance is provided in two equivalent formats, BPP and JSON.
 
-[Download all instances as a ZIP](https://github.com/lsun325/2DVSBPP-largescale/archive/refs/heads/main.zip) · [Example BPP](C1/N00160/LS2D_BC_C1_N00160_K20_I01.bpp) · [Example JSON](C1/N00160/LS2D_BC_C1_N00160_K20_I01.json)
+[Download instances and results as a ZIP](https://github.com/lsun325/2DVSBPP-largescale/archive/refs/heads/main.zip) · [Example BPP](C1/N00160/LS2D_BC_C1_N00160_K20_I01.bpp) · [Example JSON](C1/N00160/LS2D_BC_C1_N00160_K20_I01.json)
+
+## Best observed LNS solutions
+
+[Per-instance utilization](results/instances.csv) · [Packing coordinates](results/layouts/) · [Selection and file formats](results/)
+
+For each instance, we selected the feasible packing with the lowest total bin area across the available large neighborhood search (LNS) runs. The mean utilization of these 200 solutions is **97.9784%**. Runs used different time budgets, seeds and search settings.
 
 ## Problem
 
