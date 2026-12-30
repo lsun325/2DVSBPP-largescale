@@ -1,4 +1,4 @@
-# Best observed LNS solutions
+# LNS packing solutions
 
 [All 200 results](instances.csv) · [Class means](groups.csv) · [Example layout](layouts/C1/LS2D_BC_C1_N00160_K20_I01.csv)
 
@@ -10,9 +10,9 @@
 | [C4](layouts/C4/) | 50 | 75,000 | 98.4011 |
 | **All** | **200** | **174,000** | **97.9784** |
 
-## Selection and utilization
+## Utilization of the published layouts
 
-For each benchmark instance, we selected one feasible solution minimizing total bin area across the available historical LNS runs. The search covered saved packings from runs with different seeds, parameter settings and time budgets. The number of runs varied by instance. These figures summarize the best solutions observed across those experiments. They give no guarantee of optimality and should be used with care in fixed-budget comparisons.
+Each instance contributes one feasible layout selected from multiple LNS runs. The number of runs, random seeds, parameter settings and time budgets varied across instances. The table averages utilization across the published layouts. It does not estimate the expected performance of a single run under a fixed time budget.
 
 In [instances.csv](instances.csv), `item_area` sums the areas of all items and `bin_area` sums the areas of all physical bins used. Each instance's utilization is `100 * item_area / bin_area`. The class and overall means give equal weight to each instance and use the unrounded ratios. The `layout` path is relative to this directory.
 

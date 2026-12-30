@@ -4,11 +4,11 @@ This repository contains **200 generated instances** of the two-dimensional vari
 
 [Download instances and results as a ZIP](https://github.com/lsun325/2DVSBPP-largescale/archive/refs/heads/main.zip) · [Example BPP](C1/N00160/LS2D_BC_C1_N00160_K20_I01.bpp) · [Example JSON](C1/N00160/LS2D_BC_C1_N00160_K20_I01.json)
 
-## Best observed LNS solutions
+## LNS packing solutions
 
-[Per-instance utilization](results/instances.csv) · [Packing coordinates](results/layouts/) · [Selection and file formats](results/)
+[Per-instance utilization](results/instances.csv) · [Packing coordinates](results/layouts/) · [Results and file formats](results/)
 
-For each instance, we selected the feasible packing with the lowest total bin area across the available large neighborhood search (LNS) runs. The mean utilization of these 200 solutions is **97.9784%**. Runs used different time budgets, seeds and search settings.
+We provide one feasible packing per instance, selected from large neighborhood search (LNS) runs with different time budgets, seeds and search settings. Mean utilization across the 200 published packings is **97.9784%**.
 
 ## Problem
 
